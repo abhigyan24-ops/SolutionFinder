@@ -23,13 +23,13 @@ export default function LeaderboardPage() {
             Wall of Fame
           </h1>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Top performers across all chapters. Score 10/10 on quizzes to see your name here!
+            A preview with example names and scores. Results are not saved yet.
           </p>
         </div>
 
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
           <div className="p-6 border-b border-gray-100 flex flex-col sm:flex-row justify-between items-center gap-4">
-            <h2 className="font-syne font-bold text-xl text-gray-900">Current Rankings</h2>
+            <h2 className="font-syne font-bold text-xl text-gray-900">Example Rankings</h2>
             <div className="relative w-full sm:w-64">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" size={18} />
               <input 

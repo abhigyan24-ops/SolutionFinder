@@ -7,7 +7,6 @@ export const chapters = [
     name: "Squares & Square Roots",
     icon: "Square",
     color: "bg-blue-50 text-blue-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_1/viewform?embedded=true",
   },
   {
     id: 2,
@@ -15,7 +14,6 @@ export const chapters = [
     name: "Cubes & Cube Roots",
     icon: "Hexagon",
     color: "bg-purple-50 text-purple-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_2/viewform?embedded=true",
   },
   {
     id: 3,
@@ -23,7 +21,6 @@ export const chapters = [
     name: "Exponents & Radicals",
     icon: "Layers",
     color: "bg-orange-50 text-orange-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_3/viewform?embedded=true",
   },
   {
     id: 4,
@@ -31,7 +28,6 @@ export const chapters = [
     name: "Direct & Inverse Variation",
     icon: "LineChart",
     color: "bg-green-50 text-green-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_4/viewform?embedded=true",
   },
   {
     id: 5,
@@ -39,7 +35,6 @@ export const chapters = [
     name: "Profit, Loss & Discount",
     icon: "Percent",
     color: "bg-red-50 text-red-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_5/viewform?embedded=true",
   },
   {
     id: 6,
@@ -47,7 +42,6 @@ export const chapters = [
     name: "Compound Interest",
     icon: "Calculator",
     color: "bg-yellow-50 text-yellow-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_6/viewform?embedded=true",
   },
   {
     id: 7,
@@ -55,7 +49,6 @@ export const chapters = [
     name: "Algebraic Identities",
     icon: "BookOpen",
     color: "bg-indigo-50 text-indigo-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_7/viewform?embedded=true",
   },
   {
     id: 8,
@@ -63,7 +56,6 @@ export const chapters = [
     name: "Polynomials",
     icon: "Layers",
     color: "bg-pink-50 text-pink-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_8/viewform?embedded=true",
   },
   {
     id: 9,
@@ -71,7 +63,6 @@ export const chapters = [
     name: "Linear Equation in One Variable",
     icon: "LineChart",
     color: "bg-cyan-50 text-cyan-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_9/viewform?embedded=true",
   },
   {
     id: 10,
@@ -79,7 +70,6 @@ export const chapters = [
     name: "Parallel Lines",
     icon: "Layers", // Placeholder
     color: "bg-teal-50 text-teal-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_10/viewform?embedded=true",
   },
   {
     id: 11,
@@ -87,7 +77,6 @@ export const chapters = [
     name: "Understanding Quadrilaterals",
     icon: "Square",
     color: "bg-rose-50 text-rose-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_11/viewform?embedded=true",
   },
   {
     id: 12,
@@ -95,7 +84,6 @@ export const chapters = [
     name: "Construction of Quadrilaterals",
     icon: "Triangle", // Placeholder
     color: "bg-emerald-50 text-emerald-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_12/viewform?embedded=true",
   },
   {
     id: 13,
@@ -103,7 +91,6 @@ export const chapters = [
     name: "Introduction to Graphs",
     icon: "ChartBar",
     color: "bg-sky-50 text-sky-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_13/viewform?embedded=true",
   },
   {
     id: 14,
@@ -111,7 +98,6 @@ export const chapters = [
     name: "Mensuration",
     icon: "Circle",
     color: "bg-fuchsia-50 text-fuchsia-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_14/viewform?embedded=true",
   },
   {
     id: 15,
@@ -119,7 +105,6 @@ export const chapters = [
     name: "Statistics & Probability",
     icon: "PieChart",
     color: "bg-amber-50 text-amber-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_15/viewform?embedded=true",
   },
   {
     id: 16,
@@ -127,7 +112,6 @@ export const chapters = [
     name: "Rotational Symmetry",
     icon: "Circle", // Placeholder
     color: "bg-lime-50 text-lime-600",
-    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScP_placeholder_16/viewform?embedded=true",
   },
 ];
 

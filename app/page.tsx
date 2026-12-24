@@ -27,7 +27,7 @@ export default function Home() {
               transition={{ duration: 0.5, delay: 0.1 }}
               className="text-xl md:text-2xl text-gray-600 mb-10 max-w-2xl mx-auto leading-relaxed"
             >
-              Master CBSE Class 8 Mathematics. 16 chapters, 100+ questions, and instant answer checking.
+              Master CBSE Class 8 Mathematics. 16 chapters, 12 answer checkers, and timed quizzes.
             </motion.p>
             <motion.div 
               initial={{ opacity: 0, y: 20 }}
@@ -57,12 +57,12 @@ export default function Home() {
               <p className="text-gray-500 font-medium">Chapters Covered</p>
             </div>
             <div className="p-4">
-              <p className="text-4xl font-extrabold text-[#1a73e8] font-syne mb-2">100+</p>
-              <p className="text-gray-500 font-medium">Practice Questions</p>
+              <p className="text-4xl font-extrabold text-[#1a73e8] font-syne mb-2">12</p>
+              <p className="text-gray-500 font-medium">Answer Checkers</p>
             </div>
             <div className="p-4">
-              <p className="text-4xl font-extrabold text-[#1a73e8] font-syne mb-2">95%</p>
-              <p className="text-gray-500 font-medium">Students Score 80%+</p>
+              <p className="text-4xl font-extrabold text-[#1a73e8] font-syne mb-2">30</p>
+              <p className="text-gray-500 font-medium">Quiz Questions</p>
             </div>
           </div>
         </div>

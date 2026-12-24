@@ -22,7 +22,6 @@ export default function QuizClient({ chapterName, questions }: QuizClientProps) 
 
   // Certificate Form State
   const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
   const [showCertificate, setShowCertificate] = useState(false);
 
   useEffect(() => {
@@ -123,17 +122,6 @@ export default function QuizClient({ chapterName, questions }: QuizClientProps) 
                       value={name}
                       onChange={(e) => setName(e.target.value)}
                       placeholder="e.g. Abhigyan"
-                      className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all outline-none"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-sm font-bold text-gray-700 mb-1">Your Email</label>
-                    <input 
-                      type="email" 
-                      required
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      placeholder="Used to verify authenticity"
                       className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all outline-none"
                     />
                   </div>

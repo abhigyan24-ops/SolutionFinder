@@ -6,7 +6,7 @@ import { ArrowLeft } from "lucide-react";
 import QuizClient from "@/components/QuizClient";
 
 export function generateStaticParams() {
-  return chapters.map((chapter) => ({
+  return chapters.filter((c) => quizData[c.slug]).map((chapter) => ({
     chapter: chapter.slug,
   }));
 }
@@ -15,11 +15,11 @@ export default async function QuizPage({ params }: { params: Promise<{ chapter: 
   const resolvedParams = await params;
   const chapter = chapters.find((c) => c.slug === resolvedParams.chapter);
 
-  if (!chapter) {
+  if (!chapter || !quizData[chapter.slug]) {
     notFound();
   }
 
-  const questions = quizData[chapter.slug] || [];
+  const questions = quizData[chapter.slug];
 
   return (
     <div className="min-h-screen bg-gray-50 py-12">

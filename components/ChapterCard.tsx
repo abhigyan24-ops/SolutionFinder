@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
+import { quizData } from "@/lib/quiz-data";
 import { PlayCircle, Calculator, Square, Hexagon, Layers, LineChart, Percent, BookOpen, ChartBar, Circle, PieChart, Triangle } from "lucide-react";
 
 interface ChapterCardProps {
@@ -66,12 +67,12 @@ export default function ChapterCard({ chapter, index }: ChapterCardProps) {
           <Calculator size={18} />
           Practice Answers
         </Link>
-        <Link 
+        {quizData[chapter.slug] && <Link 
           href={`/quiz/${chapter.slug}`}
           className="flex items-center justify-center gap-2 w-full py-2.5 rounded-lg border border-gray-200 text-gray-700 hover:bg-gray-50 font-medium transition-colors text-sm mt-1"
         >
           Take Quiz
-        </Link>
+        </Link>}
       </div>
     </motion.div>
   );
